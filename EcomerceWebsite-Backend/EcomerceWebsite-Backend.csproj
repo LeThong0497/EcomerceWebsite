@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFramework>net5.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <UserSecretsId>aspnet-EcomerceWebsite_Backend-6EA99EB8-BB4C-4DEA-8536-0CA7D5E5D932</UserSecretsId>
     <RootNamespace>EcomerceWebsite_Backend</RootNamespace>
   </PropertyGroup>
@@ -21,6 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Ecommerce.Core\Ecommerce.DataAccessor.csproj" />
     <ProjectReference Include="..\ShareViewModel\ShareViewModel.csproj" />
   </ItemGroup>
 
